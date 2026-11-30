@@ -267,6 +267,6 @@ public class CircularSaw extends Hatchet {
 
     @Override
     public float knockback() {
-        return 0.9f;
+        return 0.25f;
     }
 }
