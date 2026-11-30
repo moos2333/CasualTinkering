@@ -145,6 +145,11 @@ public class MagicDevice extends SwordCore {
     }
 
     @Override
+    public float knockback() {
+        return 0.5F;
+    }
+
+    @Override
     public int[] getRepairParts() {
         return new int[]{1, 2};
     }
