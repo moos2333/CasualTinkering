@@ -146,7 +146,7 @@ public class MagicDevice extends SwordCore {
 
     @Override
     public float knockback() {
-        return 0.5F;
+        return 0.33F;
     }
 
     @Override
