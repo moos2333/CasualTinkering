@@ -124,8 +124,8 @@ public class CircularSaw extends Hatchet {
     }
 
     public static int getAttackInterval(ItemStack stack) {
-        float speed = ToolHelper.getAttackSpeedStat(stack);
-        speed = MathHelper.clamp(speed, 1.0f, 4.0f);
+        float speed = ToolHelper.getActualAttackSpeed(stack);
+        speed = MathHelper.clamp(speed, 1.0f, 10.0f);
         speed *= ModWhirl.getSpeedMultiplier(stack);
         int minInterval = 5 - ModWhirl.getLevel(stack);
         return Math.max((int)(20.0f / speed), minInterval);
@@ -213,7 +213,7 @@ public class CircularSaw extends Hatchet {
         HeadMaterialStats head2 = materials.get(3).getStatsOrUnknown(MaterialTypes.HEAD);
         HandleMaterialStats handle = materials.get(0).getStatsOrUnknown(MaterialTypes.HANDLE);
 
-        data.attack = 1.0f + (head1.attack * 0.8f) + (head2.attack * 0.6f);
+        data.attack = 1.0f + (head1.attack * 0.6f) + (head2.attack * 0.3f);
         data.speed = 1.0f + (head1.miningspeed * 0.8f) + (head2.miningspeed * 0.6f);
         data.durability = (int) (head1.durability + (head2.durability * 0.5f));
         data.durability *= handle.modifier;
@@ -257,7 +257,7 @@ public class CircularSaw extends Hatchet {
 
     @Override
     public double attackSpeed() {
-        return 1.0d;
+        return 2.0d;
     }
 
     @Override
