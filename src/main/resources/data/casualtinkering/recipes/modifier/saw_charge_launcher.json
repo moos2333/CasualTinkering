@@ -1,0 +1,16 @@
+{
+  "type": "tconstruct:modifier",
+  "inputs": [
+    { "type": "tconstruct:material", "item": "casualtinkering:saw_blade" },
+    { "item": "minecraft:comparator" },
+    { "item": "minecraft:dispenser" }
+  ],
+  "tools": {
+    "tag": "tconstruct:modifiable/melee/primary"
+  },
+  "slots": {
+    "abilities": 1
+  },
+  "result": "casualtinkering:saw_charge_launcher",
+  "level": 1
+}

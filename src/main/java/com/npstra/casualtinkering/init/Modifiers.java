@@ -11,6 +11,8 @@ public class Modifiers {
 
     public static final StaticModifier<CircularSawAttackModifier> CIRCULAR_SAW_ATTACK = MODIFIERS.register("circular_saw_attack", CircularSawAttackModifier::new);
 
+    public static final StaticModifier<SawChargeLauncherModifier> SAW_CHARGE_LAUNCHER = MODIFIERS.register("saw_charge_launcher", SawChargeLauncherModifier::new);
+
     public static final StaticModifier<MagicSwordModifier> MAGIC_SWORD = MODIFIERS.register("magic_sword", MagicSwordModifier::new);
 
     public static final StaticModifier<MagicSwordControlModifier> MAGIC_SWORD_CONTROL = MODIFIERS.register("magic_sword_control", MagicSwordControlModifier::new);

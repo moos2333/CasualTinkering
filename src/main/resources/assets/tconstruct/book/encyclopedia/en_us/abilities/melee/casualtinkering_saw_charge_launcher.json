@@ -1,0 +1,19 @@
+{
+  "modifier_id": "casualtinkering:saw_charge_launcher",
+  "text": [
+    {
+      "text": "Charge a saw attack and release to fire a piercing saw blade. Release after 3 seconds of charge, scaled by attack speed, or land over 5 hits while charged for over 1 second."
+    },
+    {
+      "text": "Hits up to 4 targets for 100%, 75%, 50% and 25% damage. Vanishes on hitting a block.",
+      "paragraph": true
+    }
+  ],
+  "more_text_space": true,
+  "effects": [
+    "Requires Sawing I",
+    "Max 1 level",
+    "Requires 1 ability slot",
+    "Fires for 1 durability"
+  ]
+}

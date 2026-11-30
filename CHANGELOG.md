@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.7.0
+
+- New ability modifier: Orbit Harvest. Requires Sawing; charge a saw attack and release after 3 seconds (scaled by attack speed), or after landing over 5 hits while charged for over 1 second, to fire a piercing saw blade. The blade hits up to 4 targets for 100%, 75%, 50% and 25% damage, applies the tool's traits, and costs 1 durability to fire.
+
+## 1.6.4
+
+- Fixed projectile modifiers — including knockback and delayed effects — not working when applied to the Boomerang.
+- Fixed Oversiphon consuming a whole stack of merged experience orbs instead of one, which could silently discard large amounts of experience.
+- Corrected the Throwing Knife's listed velocity and projectile damage, and added the Heat Ray Gun's durability multiplier to its encyclopedia entry.
+
 ## 1.6.3
 
 - Quartziron is now classified as a heavy ranged material, so its ranged traits and encyclopedia entry work as intended.

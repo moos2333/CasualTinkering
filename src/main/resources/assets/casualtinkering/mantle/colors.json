@@ -5,6 +5,7 @@
   },
   "modifier.casualtinkering": {
     "circular_saw_attack": "#FFFACD",
+    "saw_charge_launcher": "#FFD700",
     "magic_sword": "#00FFFF",
     "magic_sword_auto": "#00FFFF",
     "magic_sword_coop": "#00FFFF",

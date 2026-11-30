@@ -3,6 +3,7 @@ package com.npstra.casualtinkering.client;
 import com.npstra.casualtinkering.CasualTinkering;
 import com.npstra.casualtinkering.client.renderer.GunbladeBulletRenderer;
 import com.npstra.casualtinkering.client.renderer.RenderMagicSword;
+import com.npstra.casualtinkering.client.renderer.SawProjectileRenderer;
 import com.npstra.casualtinkering.client.renderer.ThrownBoomerangRenderer;
 import com.npstra.casualtinkering.init.ModEntities;
 import net.minecraft.client.renderer.item.ItemProperties;
@@ -24,6 +25,7 @@ public class ClientEvents {
         event.registerEntityRenderer(ModEntities.MAGIC_SWORD.get(), RenderMagicSword::new);
         event.registerEntityRenderer(ModEntities.THROWN_BOOMERANG.get(), ThrownBoomerangRenderer::new);
         event.registerEntityRenderer(ModEntities.GUNBLADE_BULLET.get(), GunbladeBulletRenderer::new);
+        event.registerEntityRenderer(ModEntities.SAW_PROJECTILE.get(), SawProjectileRenderer::new);
     }
 
     @SubscribeEvent

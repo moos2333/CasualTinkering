@@ -3,6 +3,7 @@ package com.npstra.casualtinkering.init;
 import com.npstra.casualtinkering.CasualTinkering;
 import com.npstra.casualtinkering.entity.EntityMagicSword;
 import com.npstra.casualtinkering.entity.GunbladeBullet;
+import com.npstra.casualtinkering.entity.SawProjectile;
 import com.npstra.casualtinkering.entity.ThrownBoomerang;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
@@ -34,6 +35,13 @@ public class ModEntities {
                     .clientTrackingRange(4)
                     .updateInterval(1)
                     .build(id("gunblade_bullet")));
+
+    public static final RegistryObject<EntityType<SawProjectile>> SAW_PROJECTILE = ENTITIES.register("saw_projectile",
+            () -> EntityType.Builder.<SawProjectile>of(SawProjectile::new, MobCategory.MISC)
+                    .sized(0.5f, 0.5f)
+                    .clientTrackingRange(4)
+                    .updateInterval(1)
+                    .build(id("saw_projectile")));
 
     private static String id(String name) {
         return CasualTinkering.MODID + ":" + name;

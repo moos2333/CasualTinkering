@@ -1,0 +1,19 @@
+{
+  "modifier_id": "casualtinkering:saw_charge_launcher",
+  "text": [
+    {
+      "text": "蓄力锯削后松开，发射穿透锯片。蓄力3秒松开，时长随攻速增减，或命中超5次且蓄力超过1秒后松开。"
+    },
+    {
+      "text": "最多穿透4个目标，伤害依次为100%、75%、50%、25%。撞上方块即消失。",
+      "paragraph": true
+    }
+  ],
+  "more_text_space": true,
+  "effects": [
+    "需要锯削 I",
+    "最高1级",
+    "需要1个能力槽",
+    "发射时消耗1点耐久"
+  ]
+}
